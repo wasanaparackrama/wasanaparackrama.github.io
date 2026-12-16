@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thilini Wasana Parackrama</title>
+<meta name="description" content="Ph.D. student at RPI working on LLM inference systems, 5G wireless networks and resource scheduling.">
+<style>
+:root{--ink:#1b1f24;--muted:#5b6470;--line:#e3e6ea;--accent:#005bc4;--bg:#fff;--chip:#f1f4f8}
+@media (prefers-color-scheme:dark){:root{--ink:#e6e8eb;--muted:#9aa3ad;--line:#2b3138;--accent:#5aa2ff;--bg:#121519;--chip:#1d2228}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+nav .in{max-width:860px;margin:auto;padding:.7rem 1.25rem;display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.92rem}
+nav .in a{color:var(--muted)}nav .in a:first-child{color:var(--ink);font-weight:600;margin-right:auto}
+main{max-width:860px;margin:auto;padding:0 1.25rem 4rem}
+header{padding:3.5rem 0 2rem}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 .4rem}
+.tag{font-size:1.1rem;color:var(--muted);margin:0 0 1.2rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{border:1px solid var(--line);border-radius:8px;padding:.4rem .85rem;font-size:.92rem;color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+section{padding-top:2.2rem}
+h2{font-size:1.25rem;margin:0 0 1rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;margin:0}
+.item{margin-bottom:1.6rem}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.2rem 1rem;color:var(--muted);font-size:.92rem}
+.meta b{color:var(--ink);font-weight:600}
+ul{padding-left:1.2rem;margin:.5rem 0}li{margin:.25rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.chips span{background:var(--chip);border-radius:999px;padding:.12rem .65rem;font-size:.82rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
+.card p{margin:.4rem 0 0;font-size:.93rem;color:var(--muted)}
+.skills dt{font-weight:600;margin-top:.7rem}.skills dd{margin:.1rem 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:1.5rem}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a href="#">Wasana Parackrama</a>
+  <a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
+  <a href="#publications">Publications</a><a href="#skills">Skills</a><a href="cv.pdf">CV</a>
+</div></nav>
+<main>
+<header>
+  <h1>Thilini Wasana Parackrama</h1>
+  <p class="tag">Ph.D. student, Computer and Systems Engineering, Rensselaer Polytechnic Institute</p>
+  <p>I work on <b>LLM inference systems</b> and <b>5G wireless networks</b>, and on how to schedule compute and radio resources together so that AI services at the network edge stay responsive. Before my Ph.D., I spent three years as a software engineer building full-stack, distributed and cloud-hosted applications. I am looking for <b>Summer 2027 internships</b> in computer systems, networking, AI infrastructure, cloud computing and software engineering.</p>
+  <div class="links">
+    <a class="btn primary" href="cv.pdf">Download CV</a>
+    <a class="btn" href="mailto:wasanaparackrama@gmail.com">Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/wasana-parackrama/">LinkedIn</a>
+    <a class="btn" href="https://github.com/wasanaparackrama">GitHub</a>
+  </div>
+</header>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="item">
+    <div class="meta"><b>Joint LLM Inference and Wireless Resource Scheduling</b><span>Aug 2026 – present</span></div>
+    <div class="meta"><span>Graduate Research Assistant, RPI · Advisor: Prof. Koushik Kar</span></div>
+    <ul>
+      <li>Built a fully software-based 5G edge inference testbed that runs vLLM behind a 5G network made of an OCUDU gNB, OpenAirInterface UEs, the Open5GS core and a ZeroMQ virtual radio broker, with no physical RF hardware.</li>
+      <li>Set up end-to-end HTTP inference over the 5G user plane using Linux network namespaces, IP routing and virtual network interfaces.</li>
+      <li>Study how LLM serving works under the hood: request queueing, batching, prefill and decode, KV-cache management, and latency metrics such as time to first token.</li>
+      <li>Run multi-user inference experiments to understand how network congestion and channel quality affect token delivery, using iperf3 and server-side metrics.</li>
+      <li>Use ns-3 for network simulation and study O-RAN multi-operator resource sharing. Current work explores scheduling LLM inference and wireless downlink resources jointly.</li>
+    </ul>
+    <div class="chips"><span>Python</span><span>Linux</span><span>vLLM</span><span>ns-3</span><span>Docker</span><span>OCUDU</span><span>OAI</span><span>Open5GS</span><span>ZeroMQ</span><span>iperf3</span></div>
+  </div>
+  <div class="item">
+    <div class="meta"><b>Automated Protein Function Prediction Using Deep Learning</b><span>Undergraduate research</span></div>
+    <div class="meta"><span>University of Peradeniya</span></div>
+    <ul>
+      <li>Predicted protein function from amino acid sequences with an ensemble of convolutional and recurrent neural networks.</li>
+      <li>Worked on sequence preprocessing, model training and evaluation, and built a Flask web app for predictions.</li>
+      <li>Led to an ISMB/ECCB 2023 poster and an IEEE MERCon 2024 paper nominated for Best Paper (Data Science and AI track).</li>
+    </ul>
+    <div class="chips"><span>TensorFlow</span><span>Keras</span><span>CNNs</span><span>RNNs</span><span>Flask</span></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="meta"><b>Software Engineer, CodeGen International</b><span>Apr 2023 – 2026 · Sri Lanka</span></div>
+    <ul>
+      <li>Led design, development, deployment and production support of the eDrops e-commerce platform across backend, web, mobile, vendor and admin apps.</li>
+      <li>Built REST APIs and distributed components, and integrated payment gateways, SMS services, RabbitMQ and third-party APIs.</li>
+      <li>Ran cloud infrastructure on Google Cloud: Compute Engine, Linux administration, Docker deployments, networking and storage, Nginx and SSL/TLS.</li>
+      <li>Managed multi-environment releases, CI/CD, database migrations, backups and production troubleshooting.</li>
+      <li>Built LLM-powered chatbots, AI agent integrations and Model Context Protocol (MCP) servers. Mentored engineers and interns.</li>
+    </ul>
+    <div class="chips"><span>Node.js</span><span>Next.js</span><span>React</span><span>Flutter</span><span>Spring Boot</span><span>PostgreSQL</span><span>MongoDB</span><span>RabbitMQ</span><span>GCP</span><span>MCP</span></div>
+  </div>
+  <div class="item">
+    <div class="meta"><b>Software Engineer Intern, hSenid Mobile Solutions</b><span>Jun 2021 – Feb 2022 · Sri Lanka</span></div>
+    <ul><li>Built frontend and backend features for the appiGo e-commerce platform, including UI, state management and authentication.</li></ul>
+    <div class="chips"><span>React</span><span>TypeScript</span><span>Kotlin</span><span>Spring Boot</span><span>Keycloak</span></div>
+  </div>
+  <div class="item">
+    <div class="meta"><b>Teaching Assistant, University of Peradeniya</b><span>May 2021 – Dec 2021</span></div>
+    <ul><li>Ran labs, prepared quizzes and graded assignments for Data Structures and Algorithms and Computing courses.</li></ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>End-to-end OFDM receiver</h3><p>Packet detection, channel estimation, equalization, and CFO/SFO correction in MATLAB. Modern Communication Systems, RPI.</p></div>
+    <div class="card"><h3><a href="https://github.com/rpi-mcs-projects/Fall26_Team1_VitalRadio">Vital-Radio</a></h3><p>Contactless breathing and heart rate estimation from FMCW radar (24 GHz EV-TINYRAD24G): range processing, target detection and phase extraction. Team project, RPI.</p></div>
+    <div class="card"><h3>Laptop price prediction</h3><p>Regression, classification and market segmentation pipeline with an FCNN ensemble and RBF SVM. Gradient descent, ridge regression, PCA and K-means written from scratch in NumPy.</p></div>
+    <div class="card"><h3><a href="https://github.com/cepdnaclk/e16-3yp-smart-shopping-cart-with-automatic-bill-system">Smart shopping cart</a></h3><p>Automatic billing with Arduino, MQTT, Flutter, Firebase and a desktop management app.</p></div>
+    <div class="card"><h3><a href="https://github.com/wasanaparackrama/Building-a-Simple-Processor">8-bit processor</a></h3><p>Single-cycle processor in Verilog HDL with ALU, register file, control logic and memory.</p></div>
+    <div class="card"><h3>Java auction system</h3><p>Client-server bidding app using socket programming and multithreading.</p></div>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <ul>
+    <li>D. Ekanayake, <b>W. Parackrama</b>, K. Prabodha, D. Herath, and I. Kahanda. “Automated Protein Function Prediction Using an Ensemble of Deep Neural Networks.” <i>IEEE MERCon</i>, 2024, pp. 260–265. <a href="https://doi.org/10.1109/MERCON63886.2024.10688625">DOI</a> · Best Paper nominee</li>
+    <li>“Combining CNNs and RNNs for Automated Protein Function Prediction.” Poster, ISMB/ECCB 2023, Lyon, France. <a href="https://iscb.junolive.co/ismb2023/live/exhibitor/ismbeccb2023_poster_2265">Poster 2265</a></li>
+  </ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="item">
+    <div class="meta"><b>Ph.D., Computer and Systems Engineering, RPI</b><span>Aug 2026 – present · Troy, NY</span></div>
+    <div class="meta"><span>Advisor: Prof. Koushik Kar · Coursework: Modern Communication Systems, Introduction to Machine Learning</span></div>
+  </div>
+  <div class="item">
+    <div class="meta"><b>B.Sc. (Hons.) Engineering, Computer Engineering, University of Peradeniya</b><span>2017 – 2023 · Sri Lanka</span></div>
+    <div class="meta"><span>Second Class Honours (Upper Division)</span></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>AI and ML systems</dt><dd>vLLM, LLM inference, KV-cache management, PyTorch, TensorFlow, Keras, scikit-learn</dd>
+    <dt>Systems and networking</dt><dd>Linux, TCP/IP, socket programming, IP routing, network namespaces, ZeroMQ, iperf3, ns-3</dd>
+    <dt>Wireless</dt><dd>5G NR, O-RAN, OCUDU, OpenAirInterface, Open5GS, OFDM, DSP, GNU Radio</dd>
+    <dt>Cloud and DevOps</dt><dd>Google Cloud, Docker, Nginx, SSL/TLS, CI/CD, Git</dd>
+    <dt>Software</dt><dd>Node.js, Express, Spring Boot, React, Next.js, Flutter, REST, WebSockets, RabbitMQ, MCP</dd>
+    <dt>Languages</dt><dd>Python, C, Java, JavaScript, TypeScript, Kotlin, Dart, SQL, MATLAB</dd>
+  </dl>
+</section>
+
+<section id="awards">
+  <h2>Honors</h2>
+  <ul>
+    <li>SLASSCOM National Ingenuity Awards: Best Innovative Product, E-Commerce and Retail (eDrops team)</li>
+    <li>Best Paper Award nominee, Data Science and AI track, MERCon 2024</li>
+    <li>Finalist, Arimac FutureCast Ideathon 2021; top 50, HackDown 2020 and MoraXtreme 5.0</li>
+  </ul>
+</section>
+</main>
+<footer>© 2026 Thilini Wasana Parackrama · Troy, NY</footer>
+</body>
+</html>
