@@ -16,6 +16,9 @@ nav .in{max-width:860px;margin:auto;padding:.7rem 1.25rem;display:flex;gap:1.1re
 nav .in a{color:var(--muted)}nav .in a:first-child{color:var(--ink);font-weight:600;margin-right:auto}
 main{max-width:860px;margin:auto;padding:0 1.25rem 4rem}
 header{padding:3.5rem 0 2rem}
+.hero{display:flex;gap:2rem;align-items:center;margin-bottom:1rem}
+.hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--line)}
+@media (max-width:600px){.hero{flex-direction:column;align-items:flex-start;gap:1rem}.hero img{width:120px;height:120px}}
 h1{font-size:2.2rem;line-height:1.2;margin:0 0 .4rem}
 .tag{font-size:1.1rem;color:var(--muted);margin:0 0 1.2rem}
 .links{display:flex;flex-wrap:wrap;gap:.6rem}
@@ -41,15 +44,20 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 <nav><div class="in">
   <a href="#">Thilini Wasana Parackrama</a>
   <a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
-  <a href="#publications">Publications</a><a href="#skills">Skills</a><a href="cv.pdf">CV</a>
+  <a href="#publications">Publications</a><a href="#skills">Skills</a><a href="assets/cv.pdf">CV</a>
 </div></nav>
 <main>
 <header>
-  <h1>Thilini Wasana Parackrama</h1>
-  <p class="tag">Ph.D. student, Computer and Systems Engineering, Rensselaer Polytechnic Institute</p>
+  <div class="hero">
+    <img src="assets/profile.jpg" alt="Photo of Thilini Wasana Parackrama" width="150" height="150">
+    <div>
+      <h1>Thilini Wasana Parackrama</h1>
+      <p class="tag">Ph.D. student, Computer and Systems Engineering, Rensselaer Polytechnic Institute</p>
+    </div>
+  </div>
   <p>I work on <b>LLM inference systems</b> and <b>5G wireless networks</b>, and on how to schedule compute and radio resources together so that AI services at the network edge stay responsive. Before my Ph.D., I spent three years as a software engineer building full-stack, distributed and cloud-hosted applications. I am looking for <b>Summer 2027 internships</b> in computer systems, networking, AI infrastructure, cloud computing and software engineering.</p>
   <div class="links">
-    <a class="btn primary" href="cv.pdf">Download CV</a>
+    <a class="btn primary" href="assets/cv.pdf">Download CV</a>
     <a class="btn" href="mailto:wasanaparackrama@gmail.com">Email</a>
     <a class="btn" href="https://www.linkedin.com/in/wasana-parackrama/">LinkedIn</a>
     <a class="btn" href="https://github.com/wasanaparackrama">GitHub</a>
